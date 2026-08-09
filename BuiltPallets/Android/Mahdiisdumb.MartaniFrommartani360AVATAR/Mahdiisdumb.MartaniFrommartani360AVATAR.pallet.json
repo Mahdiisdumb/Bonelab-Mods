@@ -1,0 +1,62 @@
+{
+  "version": 2,
+  "root": {
+    "ref": "1",
+    "type": "pallet#0"
+  },
+  "objects": {
+    "1": {
+      "barcode": "Mahdiisdumb.MartaniFrommartani360AVATAR",
+      "title": "Martani(From martani 360) AVATAR",
+      "description": "",
+      "unlockable": false,
+      "redacted": false,
+      "author": "Mahdiisdumb",
+      "version": "0.0.0",
+      "sdkVersion": "1.2.0",
+      "internal": false,
+      "crates": [
+        {
+          "ref": "2",
+          "type": "crate-avatar#0"
+        }
+      ],
+      "dataCards": [],
+      "tags": [],
+      "changelogs": [],
+      "isa": {
+        "type": "pallet#0"
+      }
+    },
+    "2": {
+      "barcode": "Mahdiisdumb.MartaniFrommartani360AVATAR.Avatar.NEWMARTANI",
+      "title": "NEWMARTANI",
+      "description": "Well its fucking martani",
+      "unlockable": false,
+      "redacted": false,
+      "packedAssets": [
+        {
+          "title": "PreviewMesh",
+          "guid": "51ed373d8e7d1c04fa862248325ddf89"
+        }
+      ],
+      "mainAsset": "6da1a5d49f2012c4ca464620533662b3",
+      "tags": [],
+      "colliderBounds": {
+        "center": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "extents": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      },
+      "isa": {
+        "type": "crate-avatar#0"
+      }
+    }
+  }
+}
