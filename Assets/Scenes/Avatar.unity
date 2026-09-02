@@ -123,72 +123,477 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!1001 &8333423965838708376
+--- !u!4 &1150608603485486437 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3074684969458634320, guid: 0595b340b8feeac4eb8b5171214327a2,
+    type: 3}
+  m_PrefabInstance: {fileID: 2692222243338072885}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2523704820006304507 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 457873975355673038, guid: 0595b340b8feeac4eb8b5171214327a2,
+    type: 3}
+  m_PrefabInstance: {fileID: 2692222243338072885}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2692222243338072885
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 7121557998451431725, guid: 6da1a5d49f2012c4ca464620533662b3,
-        type: 3}
-      propertyPath: m_Name
-      value: NEWMARTANI
-      objectReference: {fileID: 0}
-    - target: {fileID: 8772432741744367403, guid: 6da1a5d49f2012c4ca464620533662b3,
-        type: 3}
-      propertyPath: m_RootOrder
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8772432741744367403, guid: 6da1a5d49f2012c4ca464620533662b3,
-        type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8772432741744367403, guid: 6da1a5d49f2012c4ca464620533662b3,
-        type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8772432741744367403, guid: 6da1a5d49f2012c4ca464620533662b3,
-        type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8772432741744367403, guid: 6da1a5d49f2012c4ca464620533662b3,
+    - target: {fileID: 268080576708565938, guid: 0595b340b8feeac4eb8b5171214327a2,
         type: 3}
       propertyPath: m_LocalRotation.w
       value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 8772432741744367403, guid: 6da1a5d49f2012c4ca464620533662b3,
-        type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8772432741744367403, guid: 6da1a5d49f2012c4ca464620533662b3,
+    - target: {fileID: 268080576708565938, guid: 0595b340b8feeac4eb8b5171214327a2,
         type: 3}
       propertyPath: m_LocalRotation.y
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 8772432741744367403, guid: 6da1a5d49f2012c4ca464620533662b3,
-        type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8772432741744367403, guid: 6da1a5d49f2012c4ca464620533662b3,
-        type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8772432741744367403, guid: 6da1a5d49f2012c4ca464620533662b3,
+    - target: {fileID: 268080576708565938, guid: 0595b340b8feeac4eb8b5171214327a2,
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 8772432741744367403, guid: 6da1a5d49f2012c4ca464620533662b3,
+    - target: {fileID: 6842925170267463983, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7532002605694847624, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7532002605694847624, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7532002605694847624, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: neck2
+      value: 
+      objectReference: {fileID: 2523704820006304507}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _waistY
+      value: 0.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _headTop
+      value: 0.25913367
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: carpalLf
+      value: 
+      objectReference: {fileID: 6443671837555463315}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: carpalRt
+      value: 
+      objectReference: {fileID: 8844306527068334951}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _highHipY
+      value: 0.85
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: scapulaLf
+      value: 
+      objectReference: {fileID: 7997498691899628586}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: scapulaRt
+      value: 
+      objectReference: {fileID: 1150608603485486437}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _underbustY
+      value: 0.30836552
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _jawEllipseX
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _jawEllipseZ
+      value: 0.19999999
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _crotchBottom
+      value: 0.18448132
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _headEllipseX
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _headEllipseZ
+      value: 0.19999999
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _hipsEllipseX
+      value: 0.23999998
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _hipsEllipseZ
+      value: 0.17067154
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _neckEllipseX
+      value: 0.08
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _neckEllipseZ
+      value: 0.08
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _chestEllipseX
+      value: 0.2296025
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _chestEllipseZ
+      value: 0.19688521
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _waistEllipseX
+      value: 0.20750144
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _waistEllipseZ
+      value: 0.18690564
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _jawEllipseNegZ
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _headEllipseNegZ
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _hipsEllipseNegZ
+      value: 0.16886263
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _neckEllipseNegZ
+      value: 0.070305474
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _sternumEllipseZ
+      value: 0.15846309
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: bulgeGroin.apexX
+      value: 90
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: bulgeGroin.apexY
+      value: 0.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: bulgeGroin.apexZ
+      value: 0.00076058664
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _chestEllipseNegZ
+      value: 0.16195652
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _highHipsEllipseX
+      value: 0.24
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _highHipsEllipseZ
+      value: 0.16935058
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _waistEllipseNegZ
+      value: 0.16797975
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: bulgeBreast.apexX
+      value: 23.911676
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: bulgeBreast.apexY
+      value: 0.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: bulgeBreast.apexZ
+      value: 0.00032511936
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _calfEllipse.ZBias
+      value: -0.62752104
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _kneeEllipse.ZBias
+      value: -0.17812918
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: bulgeAbdomen.apexX
+      value: 29.989027
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: bulgeAbdomen.apexY
+      value: 0.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: bulgeAbdomen.apexZ
+      value: 0.0009860203
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: bulgeBreast.lowerY
+      value: 0.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _elbowEllipse.XBias
+      value: -0.052391484
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _sternumEllipseNegZ
+      value: 0.15173088
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _wristEllipse.XBias
+      value: 0.015506146
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _wristEllipse.ZBias
+      value: 0.11114643
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _calfEllipse.XRadius
+      value: 0.060666565
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _calfEllipse.ZRadius
+      value: 0.055913378
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _highHipsEllipseNegZ
+      value: 0.17704476
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _kneeEllipse.XRadius
+      value: 0.08182195
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _kneeEllipse.ZRadius
+      value: 0.07421367
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _ankleEllipse.XRadius
+      value: 0.034640193
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _ankleEllipse.ZRadius
+      value: 0.048514295
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _elbowEllipse.XRadius
+      value: 0.064254336
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _elbowEllipse.ZRadius
+      value: 0.058373768
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _forearmEllipse.XBias
+      value: -0.089824714
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _forearmEllipse.ZBias
+      value: 0.105159454
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _wristEllipse.XRadius
+      value: 0.039538033
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _wristEllipse.ZRadius
+      value: 0.04489938
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _upperarmEllipse.XBias
+      value: -0.1743891
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _forearmEllipse.XRadius
+      value: 0.06082667
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _forearmEllipse.ZRadius
+      value: 0.038090423
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _upperarmEllipse.XRadius
+      value: 0.08575122
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _upperarmEllipse.ZRadius
+      value: 0.0839631
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _thighUpperEllipse.XRadius
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: _thighUpperEllipse.ZRadius
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8010848644831632815, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: bulgeBreast.roundLowerOuter
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8377658630861672854, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: m_Name
+      value: NEWMARTANI
+      objectReference: {fileID: 0}
+    - target: {fileID: 9153773568474909484, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9153773568474909484, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9153773568474909484, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9153773568474909484, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9153773568474909484, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9153773568474909484, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9153773568474909484, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9153773568474909484, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9153773568474909484, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9153773568474909484, guid: 0595b340b8feeac4eb8b5171214327a2,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9153773568474909484, guid: 0595b340b8feeac4eb8b5171214327a2,
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 6da1a5d49f2012c4ca464620533662b3, type: 3}
+  m_SourcePrefab: {fileID: 100100000, guid: 0595b340b8feeac4eb8b5171214327a2, type: 3}
+--- !u!4 &6443671837555463315 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8948710427286349734, guid: 0595b340b8feeac4eb8b5171214327a2,
+    type: 3}
+  m_PrefabInstance: {fileID: 2692222243338072885}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &7997498691899628586 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5449464872289316639, guid: 0595b340b8feeac4eb8b5171214327a2,
+    type: 3}
+  m_PrefabInstance: {fileID: 2692222243338072885}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &8844306527068334951 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6909076190955411538, guid: 0595b340b8feeac4eb8b5171214327a2,
+    type: 3}
+  m_PrefabInstance: {fileID: 2692222243338072885}
+  m_PrefabAsset: {fileID: 0}

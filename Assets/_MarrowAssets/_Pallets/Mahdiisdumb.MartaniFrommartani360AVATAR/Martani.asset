@@ -22,12 +22,12 @@ MonoBehaviour:
   _boneTags:
     _tags: []
   _mainAsset:
-    _assetGUID: 6da1a5d49f2012c4ca464620533662b3
+    _assetGUID: 0595b340b8feeac4eb8b5171214327a2
     _editorAssetChanged: 0
   _previewMesh:
     _assetGUID: 51ed373d8e7d1c04fa862248325ddf89
     _editorAssetChanged: 1
-  _customQuality: 1
+  _customQuality: 0
   _previewMeshQuality: 1
   _maxLODLevel: 0
   _colliderBounds:

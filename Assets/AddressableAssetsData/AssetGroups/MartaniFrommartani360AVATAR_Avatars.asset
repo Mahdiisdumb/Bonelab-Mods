@@ -17,13 +17,8 @@ MonoBehaviour:
     m_SerializedData: []
   m_GUID: be131efa5ac24364c97a617c28d8ad43
   m_SerializeEntries:
-  - m_GUID: 6da1a5d49f2012c4ca464620533662b3
+  - m_GUID: 0595b340b8feeac4eb8b5171214327a2
     m_Address: Avatar/NEWMARTANI
-    m_ReadOnly: 0
-    m_SerializedLabels: []
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 51ed373d8e7d1c04fa862248325ddf89
-    m_Address: PreviewMesh/NEWMARTANI
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
