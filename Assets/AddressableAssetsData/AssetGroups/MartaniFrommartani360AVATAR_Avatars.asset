@@ -22,6 +22,11 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 51ed373d8e7d1c04fa862248325ddf89
+    m_Address: PreviewMesh/NEWMARTANI
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: 68b4291d426d6c24aa943306839f0473, type: 2}
   m_SchemaSet:

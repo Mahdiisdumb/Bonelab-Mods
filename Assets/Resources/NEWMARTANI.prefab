@@ -962,7 +962,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2698000684203599755}
   m_LocalRotation: {x: -0.045601647, y: 0.0000019863494, z: -0.000025343565, w: 0.9989597}
-  m_LocalPosition: {x: 9.0542357e-10, y: 0.065712824, z: -0.0060120714}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2610,6 +2610,7 @@ Animator:
   m_HasTransformHierarchy: 1
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!114 &8010848644831632815
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2635,101 +2636,101 @@ MonoBehaviour:
   - {fileID: 6583432161590860041}
   hairMeshes:
   - {fileID: 7776614987956597128}
-  eyeOffset: 0.02
+  eyeOffset: 0.0453
   wristLf: {fileID: 2735177533260188030}
   wristRt: {fileID: 6483971840758259951}
-  neck2: {fileID: 0}
-  scapulaLf: {fileID: 0}
-  scapulaRt: {fileID: 0}
-  carpalLf: {fileID: 0}
-  carpalRt: {fileID: 0}
+  neck2: {fileID: 457873975355673038}
+  scapulaLf: {fileID: 5449464872289316639}
+  scapulaRt: {fileID: 3074684969458634320}
+  carpalLf: {fileID: 8948710427286349734}
+  carpalRt: {fileID: 6909076190955411538}
   twistUpperArmLf: {fileID: 0}
   twistUpperArmRt: {fileID: 0}
   twistForearmLf: {fileID: 0}
   twistForearmRt: {fileID: 0}
   twistUpperThighLf: {fileID: 0}
   twistUpperThighRt: {fileID: 0}
-  _headTop: 0.068
+  _headTop: 0.25913367
   _chinY: 0.068
-  _underbustY: 0.35
-  _waistY: 0.62
-  _highHipY: 0.81
-  _crotchBottom: 0.04
-  _headEllipseX: 0.044
-  _jawEllipseX: 0.044
-  _neckEllipseX: 0.035
-  _chestEllipseX: 0.1
-  _waistEllipseX: 0.091
-  _highHipsEllipseX: 0.091
-  _hipsEllipseX: 0.091
-  _headEllipseZ: 0.06
-  _jawEllipseZ: 0.06
-  _neckEllipseZ: 0.04
-  _sternumEllipseZ: 0.052
-  _chestEllipseZ: 0.076
-  _waistEllipseZ: 0.075
-  _highHipsEllipseZ: 0.07
-  _hipsEllipseZ: 0.07
-  _headEllipseNegZ: 0.06
-  _jawEllipseNegZ: 0.06
-  _neckEllipseNegZ: 0.03
-  _sternumEllipseNegZ: 0.052
-  _chestEllipseNegZ: 0.07
-  _waistEllipseNegZ: 0.06
-  _highHipsEllipseNegZ: 0.07
-  _hipsEllipseNegZ: 0.08
+  _underbustY: 0.30836552
+  _waistY: 0.7
+  _highHipY: 0.84936726
+  _crotchBottom: 0.18448132
+  _headEllipseX: 0.1889973
+  _jawEllipseX: 0.15107866
+  _neckEllipseX: 0.08
+  _chestEllipseX: 0.2296025
+  _waistEllipseX: 0.20871691
+  _highHipsEllipseX: 0.23999998
+  _hipsEllipseX: 0.23999998
+  _headEllipseZ: 0.19999999
+  _jawEllipseZ: 0.19999999
+  _neckEllipseZ: 0.08
+  _sternumEllipseZ: 0.15925317
+  _chestEllipseZ: 0.19688521
+  _waistEllipseZ: 0.18690564
+  _highHipsEllipseZ: 0.16935058
+  _hipsEllipseZ: 0.17067154
+  _headEllipseNegZ: 0.02
+  _jawEllipseNegZ: 0.02
+  _neckEllipseNegZ: 0.070305474
+  _sternumEllipseNegZ: 0.14664517
+  _chestEllipseNegZ: 0.15794326
+  _waistEllipseNegZ: 0.16797975
+  _highHipsEllipseNegZ: 0.17704476
+  _hipsEllipseNegZ: 0.17597371
   _thighUpperEllipse:
-    XRadius: 0.03
+    XRadius: 0.1
     XBias: 0
-    ZRadius: 0.03
+    ZRadius: 0.1
     ZBias: 0
   _kneeEllipse:
-    XRadius: 0.03
+    XRadius: 0.07555091
     XBias: 0
-    ZRadius: 0.03
-    ZBias: 0
+    ZRadius: 0.07421367
+    ZBias: -0.3067913
   _calfEllipse:
-    XRadius: 0.03
-    XBias: 0
-    ZRadius: 0.03
-    ZBias: 0
+    XRadius: 0.060521804
+    XBias: 0.06917005
+    ZRadius: 0.04813427
+    ZBias: -0.62752104
   _ankleEllipse:
-    XRadius: 0.03
+    XRadius: 0.034640193
     XBias: 0
-    ZRadius: 0.03
+    ZRadius: 0.048514295
     ZBias: 0
   _upperarmEllipse:
-    XRadius: 0.03
-    XBias: 0
-    ZRadius: 0.03
+    XRadius: 0.08575122
+    XBias: -0.1743891
+    ZRadius: 0.0839631
     ZBias: 0
   _elbowEllipse:
-    XRadius: 0.03
-    XBias: 0
-    ZRadius: 0.03
+    XRadius: 0.054138944
+    XBias: -0.052391484
+    ZRadius: 0.06424271
     ZBias: 0
   _forearmEllipse:
-    XRadius: 0.03
-    XBias: 0
-    ZRadius: 0.03
-    ZBias: 0
+    XRadius: 0.058279756
+    XBias: -0.089824714
+    ZRadius: 0.057892364
+    ZBias: 0.105159454
   _wristEllipse:
-    XRadius: 0.03
-    XBias: 0
-    ZRadius: 0.03
-    ZBias: 0
+    XRadius: 0.039538033
+    XBias: 0.015506146
+    ZRadius: 0.05014975
+    ZBias: 0.11114643
   bulgeBreast:
-    apexX: 26
-    apexY: 0.5
-    apexZ: 0
+    apexX: 23.911676
+    apexY: 0.01
+    apexZ: 0.00032511936
     upperY: 1
-    lowerY: 1
+    lowerY: 0.01
     innerX: 26
     outerX: 32
     roundUpperInner: 0.1
     roundUpperOuter: 0
     roundLowerInner: 0.9
-    roundLowerOuter: 0.4
+    roundLowerOuter: 0
     swellUpper: 0.1
     swellLower: 0.2
     swellInner: 0.2
@@ -2757,9 +2758,9 @@ MonoBehaviour:
     primaryRt: {fileID: 0}
     secondaryLf: {fileID: 0}
   bulgeAbdomen:
-    apexX: 26
-    apexY: 0.5
-    apexZ: 0
+    apexX: 29.989027
+    apexY: 0.01
+    apexZ: 0.0009860203
     upperY: 1
     lowerY: 1
     innerX: 26
@@ -2795,9 +2796,9 @@ MonoBehaviour:
     primaryRt: {fileID: 0}
     secondaryLf: {fileID: 0}
   bulgeGroin:
-    apexX: 26
-    apexY: 0.5
-    apexZ: 0
+    apexX: 90
+    apexY: 0.01
+    apexZ: 0.00076058664
     upperY: 1
     lowerY: 1
     innerX: 26

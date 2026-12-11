@@ -20,7 +20,7 @@ MonoBehaviour:
   _redacted: 0
   _author: Mahdiisdumb
   _version: 0.0.0
-  _sdkVersion: 1.2.0
+  _sdkVersion: 1.2.1
   _internal: 0
   _crates:
   - {fileID: 11400000, guid: e12628fea2ab09e4bb06c88dc6e36429, type: 2}

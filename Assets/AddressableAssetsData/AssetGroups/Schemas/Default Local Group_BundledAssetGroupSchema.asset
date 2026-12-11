@@ -34,7 +34,7 @@ MonoBehaviour:
   m_RedirectLimit: -1
   m_RetryCount: 0
   m_BuildPath:
-    m_Id: BuiltPallets/Android/Mahdiisdumb.MartaniFrommartani360AVATAR
+    m_Id: BuiltPallets/StandaloneWindows64/Mahdiisdumb.MartaniFrommartani360AVATAR
   m_LoadPath:
     m_Id: 'PALLET_BARCODE:Mahdiisdumb.MartaniFrommartani360AVATAR:'
   m_BundleMode: 0
